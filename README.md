@@ -1,6 +1,3 @@
-# Deep-Learning-Course
-Hands-on deep learning implementations including MLP, CNN, RNN, Transformer, GAN, GNN, NLP, CV, and audio models.
-
 # Deep Learning Course
 
 A structured collection of hands-on deep learning implementations developed using PyTorch.  
