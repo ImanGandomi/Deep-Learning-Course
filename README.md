@@ -4,21 +4,21 @@ Hands-on PyTorch coursework and experiments covering image classification, seque
 
 ## Current Contents
 
-Six chapters contain code imported from my local `Codes_for_Hosam` collection, which I worked on during learning and practice. These are educational experiments, including adaptations and exercises; they are presented as coursework rather than original research contributions.
+Six chapters contain coursework implementations and exercises that I worked on during learning and practice. These are educational experiments, including adaptations and exercises; they are presented as coursework rather than original research contributions.
 
 | Chapter | Topic | Current contents |
 | --- | --- | --- |
-| [01](chapter_01_mlp_regression/) | MLP & Regression | Planned — placeholder |
-| [02](chapter_02_mlp_classification/) | MLP Classification | Planned — placeholder |
+| [01](chapter_01_mlp_regression/) | MLP & Regression | Planned - placeholder |
+| [02](chapter_02_mlp_classification/) | MLP Classification | Planned - placeholder |
 | [03](chapter_03_cnn/) | CNNs | CIFAR-10 CNN and feature maps; MNIST exercise |
 | [04](chapter_04_rnn/) | RNN / LSTM / GRU | HAR sequence models and a regression exercise |
 | [05](chapter_05_transformer/) | Transformers | HAR Transformer and learning-rate experiments |
 | [06](chapter_06_gan/) | GANs | MNIST generation and conditional GAN exercise |
 | [07](chapter_07_knowledge_distillation/) | Knowledge Distillation | CIFAR-10 teacher/student models and distillation |
 | [08](chapter_08_computer_vision/) | Computer Vision | Stanford Dogs / ResNet-18 setup and image preprocessing |
-| [09](chapter_09_nlp/) | NLP | Planned — placeholder |
-| [10](chapter_10_audio_processing/) | Audio Processing | Planned — placeholder |
-| [11](chapter_11_gnn/) | GNNs | Planned — placeholder |
+| [09](chapter_09_nlp/) | NLP | Planned - placeholder |
+| [10](chapter_10_audio_processing/) | Audio Processing | Planned - placeholder |
+| [11](chapter_11_gnn/) | GNNs | Planned - placeholder |
 
 Imported code has been organized and syntax-checked. Some entry points run exploratory steps, visualization, or checkpoint-dependent workflows rather than full training. End-to-end execution and performance have not been revalidated; each chapter README describes its current requirements.
 
@@ -53,18 +53,18 @@ Some scripts open Matplotlib windows and retain a standard-library `turtle` impo
 
 ## Source Organization
 
-| Original local folder | Repository chapter |
+| Topic | Chapter directory |
 | --- | --- |
-| `Fasl_CNN` | `chapter_03_cnn` |
-| `Fasl_rnn_lstm_gru` | `chapter_04_rnn` |
-| `Fasl_Transformer` | `chapter_05_transformer` |
-| `Fasl_GAN` | `chapter_06_gan` |
-| `Fasl_Learning` | `chapter_07_knowledge_distillation` |
-| `Fasl_CV` | `chapter_08_computer_vision` |
+| Convolutional neural networks | `chapter_03_cnn` |
+| Recurrent neural networks | `chapter_04_rnn` |
+| Transformers | `chapter_05_transformer` |
+| Generative adversarial networks | `chapter_06_gan` |
+| Knowledge distillation | `chapter_07_knowledge_distillation` |
+| Computer vision | `chapter_08_computer_vision` |
 
-Files use descriptive names such as `models.py`, `dataset.py`, `training.py`, and `exercise.py`. Local imports were updated to match. See [docs/source-map.json](docs/source-map.json) for the original names and transformation records.
+Files use descriptive names such as `models.py`, `dataset.py`, `training.py`, and `exercise.py`. Local imports were updated to match. See [docs/code-manifest.json](docs/code-manifest.json) for the organized file list, content hashes, and transformation records.
 
-Dataset copies, saved weights, Python caches, and the separate local `Deep-Learning-Course2` scaffold were not included in this import. Existing unimplemented chapters remain marked as planned.
+Dataset copies, saved weights, Python caches, and duplicate local scaffolding were not included in this import. Existing unimplemented chapters remain marked as planned.
 
 ## License
 

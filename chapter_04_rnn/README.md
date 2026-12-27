@@ -5,7 +5,7 @@ Recurrent and CNN-LSTM models for human activity recognition, plus a sequence re
 ## Files
 
 - `main.py`: original lesson or experiment entry point.
-- `exercise.py`: the original `Main_Tamrin.py` exercise.
+- `exercise.py`: the chapter's practice exercise.
 - `models.py`: model definitions; some earlier lesson models are retained.
 - `dataset.py`: dataset and preprocessing helpers.
 - `training.py`: training and evaluation helpers.
@@ -34,6 +34,6 @@ The local imports and data paths expect the chapter directory as the working dir
 
 ## Status and Origin
 
-Imported from `Codes_for_Hosam/Fasl_rnn_lstm_gru`, identified by Iman Gandomi as code he worked on. Names and local imports were standardized during organization; training logic and experimental choices were retained. See [the source map](../docs/source-map.json) for file-level provenance.
+Coursework and exercises worked on by Iman Gandomi. File names and local imports were standardized during organization; training logic and experimental choices were retained. See [the code manifest](../docs/code-manifest.json) for file-level organization records.
 
 All imported Python files pass syntax compilation and static local import checks. End-to-end training and reported model performance have not been revalidated in this organized version.

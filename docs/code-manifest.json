@@ -1,0 +1,307 @@
+{
+  "scope": "Organized coursework chapters and exercises worked on by Iman Gandomi.",
+  "files": [
+    {
+      "path": "chapter_03_cnn/dataset.py",
+      "sha256": "1bc7cb4558c247d7057cbc64ff4efa343a324afe290deb1bcb6c290312549b2d",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_03_cnn/learning_steps.py",
+      "sha256": "d0f449992f90d88831cdd7d9daa92e5392684cbbb9ae98f430cd0b3774b28fab",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_03_cnn/metrics.py",
+      "sha256": "edbe7fb7929516c64a52202efc3f853a4b99478cf327628fd476576d5f1cab27",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_03_cnn/main.py",
+      "sha256": "4a6cee944740f4e4e6f9dccb681104bd47d32811fbd50f6448f6ebe391c8f564",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_03_cnn/exercise.py",
+      "sha256": "3247d4a07abd98659894f38f28d1b006ba3a4fc73758ac2cd172e8a394be7867",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_03_cnn/models.py",
+      "sha256": "3e469031b1786fb91d7f2fe942dbfd18120b905a5c45d11c7ccf95171ab33d22",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_03_cnn/training.py",
+      "sha256": "2f5e6b8a061f6f6c88a70f144dcfa538a79347dcc6292818a60af3a6462527c7",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_04_rnn/dataset.py",
+      "sha256": "6ee4d8beedb8ef883d7352d778d481304f3db50818bddacbc49bf9ce9f098461",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_04_rnn/learning_steps.py",
+      "sha256": "4335ef64c95bf0d7fea27f6251ab479c250427e5518bb57997091ea894780319",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_04_rnn/metrics.py",
+      "sha256": "edbe7fb7929516c64a52202efc3f853a4b99478cf327628fd476576d5f1cab27",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_04_rnn/main.py",
+      "sha256": "75c2ac2db540e59ea17797e4ecda29648fafd0dd4aabee512909df2e4c8ec98c",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_04_rnn/exercise.py",
+      "sha256": "5e8ee71c3da87bf9b7ba147520ab3fdbf00b52756ca772e3eb13488cabedbf9e",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_04_rnn/models.py",
+      "sha256": "b9f1bb183e46058390000aad98b5e6368d42003eb3a0fa24cd01579c6f729d23",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_04_rnn/training.py",
+      "sha256": "d6aa6b92c039c1a51567313e3d0e4b257dc5be9c5851a422c25a754b85f42b1d",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_05_transformer/dataset.py",
+      "sha256": "93137bc70ee60be629ce090d9bb5466755dd897dfc845747d2883d19077cac72",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_05_transformer/learning_steps.py",
+      "sha256": "c98b87f892051c9568f2c32d12dbd0935ee8e7e5fb575aa529531c9eb16c24d7",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_05_transformer/metrics.py",
+      "sha256": "edbe7fb7929516c64a52202efc3f853a4b99478cf327628fd476576d5f1cab27",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_05_transformer/main.py",
+      "sha256": "72eb2413ab02cb3f1bc0ef1f8ec22224fad53e67be9077aa07a79bc2fa4d1f50",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_05_transformer/exercise.py",
+      "sha256": "5e8ee71c3da87bf9b7ba147520ab3fdbf00b52756ca772e3eb13488cabedbf9e",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_05_transformer/models.py",
+      "sha256": "ce5c197dc1c30dd88e14a2307c707808dc7b8f5a0446441e0f7c7f3effac1d59",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_05_transformer/training.py",
+      "sha256": "26b5c47fbaec964e7f42d8d2a33b33c0f8fdbddb5bd0bbc55ff3fbecbe31c774",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_06_gan/dataset.py",
+      "sha256": "1bc7cb4558c247d7057cbc64ff4efa343a324afe290deb1bcb6c290312549b2d",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_06_gan/settings.py",
+      "sha256": "d6c898cb8d0898ce23044dc936b7363dc92c709ac650a25f26149fdc00deb5e3",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_06_gan/learning_steps.py",
+      "sha256": "d0f449992f90d88831cdd7d9daa92e5392684cbbb9ae98f430cd0b3774b28fab",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_06_gan/metrics.py",
+      "sha256": "edbe7fb7929516c64a52202efc3f853a4b99478cf327628fd476576d5f1cab27",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_06_gan/main.py",
+      "sha256": "21d24a8e0a14e8b656ec51372599153f3eed61168e24ff7ed31a711b4555323c",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_06_gan/exercise.py",
+      "sha256": "a19fe307677bca8bcb6d071a2dcdebf3875b5f9ab8c7650c2259f04288502274",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_06_gan/models.py",
+      "sha256": "067e99122d602d4038b9fe08fff4e3f3d104934ba8ccb8f1da5e6669175ace18",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_06_gan/training.py",
+      "sha256": "2f5e6b8a061f6f6c88a70f144dcfa538a79347dcc6292818a60af3a6462527c7",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_07_knowledge_distillation/dataset.py",
+      "sha256": "1bc7cb4558c247d7057cbc64ff4efa343a324afe290deb1bcb6c290312549b2d",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_07_knowledge_distillation/learning_steps.py",
+      "sha256": "ea911c9bf069e9abd4a685d9b4a0e647caf1717173069bc9f8ff01ecba2f1513",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_07_knowledge_distillation/metrics.py",
+      "sha256": "e35724b03739eb3fedbf6e372775c7dc053b5f2a32ffdee04fe05f89340f5899",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_07_knowledge_distillation/main.py",
+      "sha256": "2886c1fd247046630d223aeae30d0f2b74a0d225efa20f1d4718244780d14cfa",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_07_knowledge_distillation/exercise.py",
+      "sha256": "624c6b1d3662a698bacf70c6d79e7b506d8fc630d411665cf91537861b0dbbc9",
+      "changes": [
+        "Renamed module files and adjusted local imports.",
+        "Removed unused CNN_model import; no such symbol exists in this chapter's models module."
+      ]
+    },
+    {
+      "path": "chapter_07_knowledge_distillation/models.py",
+      "sha256": "4619c2c886ba5d2b17052a85883ab0a40edbdb8a77a75616a9d9e3e83274ec45",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_07_knowledge_distillation/training.py",
+      "sha256": "c801b6558d3c016f306236fa101d5aa68d5286ba52f4ac29fcb25f35bebf15cd",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_08_computer_vision/dataset.py",
+      "sha256": "7308187d3dc76ca628bb2023d83706057887a4cb168e95272df8288a86ed8d87",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_08_computer_vision/learning_steps.py",
+      "sha256": "d0f449992f90d88831cdd7d9daa92e5392684cbbb9ae98f430cd0b3774b28fab",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_08_computer_vision/metrics.py",
+      "sha256": "edbe7fb7929516c64a52202efc3f853a4b99478cf327628fd476576d5f1cab27",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_08_computer_vision/main.py",
+      "sha256": "8cebd694dc74001efc4c369942e8b28bd73855f2fd2848f887fec99f97d10cab",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_08_computer_vision/exercise.py",
+      "sha256": "3247d4a07abd98659894f38f28d1b006ba3a4fc73758ac2cd172e8a394be7867",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_08_computer_vision/models.py",
+      "sha256": "3e469031b1786fb91d7f2fe942dbfd18120b905a5c45d11c7ccf95171ab33d22",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    },
+    {
+      "path": "chapter_08_computer_vision/training.py",
+      "sha256": "2f5e6b8a061f6f6c88a70f144dcfa538a79347dcc6292818a60af3a6462527c7",
+      "changes": [
+        "Renamed module files and adjusted local imports."
+      ]
+    }
+  ]
+}
