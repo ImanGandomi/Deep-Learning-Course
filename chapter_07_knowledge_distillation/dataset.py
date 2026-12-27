@@ -1,0 +1,48 @@
+import glob
+import torch.nn as nn
+import torch
+import numpy as np
+import matplotlib.pyplot as plt
+
+def hardataset(phase):
+    x = []
+    data_dir = f"./Data/UCI HAR Dataset/{phase}/Inertial Signals/*"
+    for file in glob.glob(data_dir):
+        x.append(np.loadtxt(file))
+    y = np.loadtxt(f"Data/UCI HAR Dataset/{phase}/y_{phase}.txt")
+
+    x_t = torch.FloatTensor(np.array(x)).permute(1, 2, 0)
+    y_t = torch.LongTensor(y) - 1
+
+    return x_t, y_t
+
+
+def normalize_image(image):
+  image_min = image.min()
+  image_max = image.max()
+  image.clamp_(min = image_min, max = image_max)
+  image.add_(-image_min).div_(image_max - image_min + 1e-5)
+  return image
+
+def plot_images(images, labels, classes, normalize=True):
+  n_images = len(images)
+
+  rows = int(np.sqrt(n_images))
+  cols = int(np.sqrt(n_images))
+
+  fig = plt.figure(figsize=(10, 10))
+
+  for i in range(rows*cols):
+
+    ax = fig.add_subplot(rows, cols, i+1)
+    
+    image = images[i]
+    if normalize:
+      image = normalize_image(image)
+
+    ax.imshow(image.permute(1, 2, 0).cpu().numpy())
+    ax.set_title(classes[labels[i]])
+    ax.axis('off')
+
+
+
