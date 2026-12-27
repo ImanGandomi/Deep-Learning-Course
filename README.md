@@ -1,97 +1,62 @@
 # Deep Learning Course
 
-A structured collection of hands-on deep learning implementations developed using PyTorch.  
-This repository includes mini-projects for each major deep learning topic, implemented using Python and common scientific libraries such as NumPy, Matplotlib, scikit-learn, and more.
+A work-in-progress collection of hands-on deep learning mini-projects, organized into 11 planned chapters.
 
----
+## Current Status
 
-## 📘 Course Overview
+The chapter structure is in place. All 11 chapter `main.py` files currently contain implementation placeholders; the mini-projects and their results are not yet available.
 
-This repository contains 11 chapters, each focusing on a fundamental deep learning concept or architecture.  
-Every chapter includes a **mini‑project** applying the core concepts in practice.
+The CNN chapter also includes an initial dataset utility in [Dataset.py](chapter_03_cnn/Dataset.py). This is an early component, rather than a complete training or evaluation pipeline.
 
-Chapters:
+## Planned Chapters
 
-1. **MLP & Regression**  
-2. **MLP Classification**  
-3. **Convolutional Neural Networks (CNN)**  
-4. **Recurrent Neural Networks (RNN)**  
-5. **Transformers**  
-6. **Generative Adversarial Networks (GANs)**  
-7. **Knowledge Distillation**  
-8. **Computer Vision**  
-9. **Natural Language Processing (NLP)**  
-10. **Audio Processing**  
-11. **Graph Neural Networks (GNN)**
+| Chapter | Topic | Implementation status |
+| --- | --- | --- |
+| [01](chapter_01_mlp_regression/) | MLP & Regression | Planned — placeholder |
+| [02](chapter_02_mlp_classification/) | MLP Classification | Planned — placeholder |
+| [03](chapter_03_cnn/) | Convolutional Neural Networks | Initial dataset utility; main implementation pending |
+| [04](chapter_04_rnn/) | Recurrent Neural Networks | Planned — placeholder |
+| [05](chapter_05_transformer/) | Transformers | Planned — placeholder |
+| [06](chapter_06_gan/) | Generative Adversarial Networks | Planned — placeholder |
+| [07](chapter_07_knowledge_distillation/) | Knowledge Distillation | Planned — placeholder |
+| [08](chapter_08_computer_vision/) | Computer Vision | Planned — placeholder |
+| [09](chapter_09_nlp/) | Natural Language Processing | Planned — placeholder |
+| [10](chapter_10_audio_processing/) | Audio Processing | Planned — placeholder |
+| [11](chapter_11_gnn/) | Graph Neural Networks | Planned — placeholder |
 
----
+## Repository Structure
 
-## 📂 Repository Structure
-
-Each chapter is organized in its own folder:
-Deep Learning Course/
-
-│
-
+```text
+Deep-Learning-Course/
 ├── chapter_01_mlp_regression/
-
 ├── chapter_02_mlp_classification/
-
 ├── chapter_03_cnn/
-
+│   ├── Dataset.py
+│   ├── main.py
+│   └── README.md
 ├── chapter_04_rnn/
-
 ├── chapter_05_transformer/
-
 ├── chapter_06_gan/
-
 ├── chapter_07_knowledge_distillation/
-
 ├── chapter_08_computer_vision/
-
 ├── chapter_09_nlp/
-
 ├── chapter_10_audio_processing/
+├── chapter_11_gnn/
+├── create_structure.py
+├── LICENSE
+└── README.md
+```
 
-└── chapter_11_gnn/
+Each chapter directory currently contains a placeholder `main.py` and an initial `README.md`.
 
+## Setup and Execution
 
-Inside each chapter folder:
+A dependency manifest and runnable mini-project instructions are not yet provided. Setup commands, data requirements, and training and evaluation instructions will be documented alongside the chapter implementations.
 
-chapter_X/
+## Planned Stack
 
-│
+Python, PyTorch, NumPy, Matplotlib, and scikit-learn.
 
-├── main.py # Mini-project implementation
+## License
 
-└── README.md # Description of task, approach, and results
-
-
-
-## 🛠 Technologies & Libraries
-
-This repository primarily uses:
-- PyTorch  
-- NumPy  
-- Matplotlib  
-- scikit-learn  
-- and additional common scientific Python libraries
-
-## 🚀 How to Run
-
-1. Install dependencies:
-pip install -r requirements.txt
-
-
-2. Navigate to any chapter folder:
-cd chapter_03_cnn
-
-3. Run the mini-project:
-python main.py
-
-
-## 📌 Notes
-
-- This repository is designed to demonstrate practical understanding rather than production-grade code.  
-- Each chapter focuses on clarity and core deep learning concepts.
-`
+This repository is licensed under the [MIT License](LICENSE).
