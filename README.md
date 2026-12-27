@@ -1,62 +1,71 @@
 # Deep Learning Course
 
-A work-in-progress collection of hands-on deep learning mini-projects, organized into 11 planned chapters.
+Hands-on PyTorch coursework and experiments covering image classification, sequence modeling, generative models, knowledge distillation, and computer vision.
 
-## Current Status
+## Current Contents
 
-The chapter structure is in place. All 11 chapter `main.py` files currently contain implementation placeholders; the mini-projects and their results are not yet available.
+Six chapters contain code imported from my local `Codes_for_Hosam` collection, which I worked on during learning and practice. These are educational experiments, including adaptations and exercises; they are presented as coursework rather than original research contributions.
 
-The CNN chapter also includes an initial dataset utility in [Dataset.py](chapter_03_cnn/Dataset.py). This is an early component, rather than a complete training or evaluation pipeline.
-
-## Planned Chapters
-
-| Chapter | Topic | Implementation status |
+| Chapter | Topic | Current contents |
 | --- | --- | --- |
 | [01](chapter_01_mlp_regression/) | MLP & Regression | Planned — placeholder |
 | [02](chapter_02_mlp_classification/) | MLP Classification | Planned — placeholder |
-| [03](chapter_03_cnn/) | Convolutional Neural Networks | Initial dataset utility; main implementation pending |
-| [04](chapter_04_rnn/) | Recurrent Neural Networks | Planned — placeholder |
-| [05](chapter_05_transformer/) | Transformers | Planned — placeholder |
-| [06](chapter_06_gan/) | Generative Adversarial Networks | Planned — placeholder |
-| [07](chapter_07_knowledge_distillation/) | Knowledge Distillation | Planned — placeholder |
-| [08](chapter_08_computer_vision/) | Computer Vision | Planned — placeholder |
-| [09](chapter_09_nlp/) | Natural Language Processing | Planned — placeholder |
+| [03](chapter_03_cnn/) | CNNs | CIFAR-10 CNN and feature maps; MNIST exercise |
+| [04](chapter_04_rnn/) | RNN / LSTM / GRU | HAR sequence models and a regression exercise |
+| [05](chapter_05_transformer/) | Transformers | HAR Transformer and learning-rate experiments |
+| [06](chapter_06_gan/) | GANs | MNIST generation and conditional GAN exercise |
+| [07](chapter_07_knowledge_distillation/) | Knowledge Distillation | CIFAR-10 teacher/student models and distillation |
+| [08](chapter_08_computer_vision/) | Computer Vision | Stanford Dogs / ResNet-18 setup and image preprocessing |
+| [09](chapter_09_nlp/) | NLP | Planned — placeholder |
 | [10](chapter_10_audio_processing/) | Audio Processing | Planned — placeholder |
-| [11](chapter_11_gnn/) | Graph Neural Networks | Planned — placeholder |
+| [11](chapter_11_gnn/) | GNNs | Planned — placeholder |
 
-## Repository Structure
+Imported code has been organized and syntax-checked. Some entry points run exploratory steps, visualization, or checkpoint-dependent workflows rather than full training. End-to-end execution and performance have not been revalidated; each chapter README describes its current requirements.
 
-```text
-Deep-Learning-Course/
-├── chapter_01_mlp_regression/
-├── chapter_02_mlp_classification/
-├── chapter_03_cnn/
-│   ├── Dataset.py
-│   ├── main.py
-│   └── README.md
-├── chapter_04_rnn/
-├── chapter_05_transformer/
-├── chapter_06_gan/
-├── chapter_07_knowledge_distillation/
-├── chapter_08_computer_vision/
-├── chapter_09_nlp/
-├── chapter_10_audio_processing/
-├── chapter_11_gnn/
-├── create_structure.py
-├── LICENSE
-└── README.md
+## Setup
+
+Create and activate a Python virtual environment, then install the packages listed in [requirements.txt](requirements.txt):
+
+```bash
+python -m venv .venv
+# Windows PowerShell: .\.venv\Scripts\Activate.ps1
+# macOS / Linux: source .venv/bin/activate
+python -m pip install -r requirements.txt
 ```
 
-Each chapter directory currently contains a placeholder `main.py` and an initial `README.md`.
+The requirements list is derived from source imports and is not a tested version lock. PyTorch and torchvision must be compatible with each other and with the intended CPU/CUDA environment.
 
-## Setup and Execution
+## Data and Execution
 
-A dependency manifest and runnable mini-project instructions are not yet provided. Setup commands, data requirements, and training and evaluation instructions will be documented alongside the chapter implementations.
+Datasets and checkpoints are stored locally. Prepare the data described in the chosen chapter's README; many dataset constructors use `download=False`.
 
-## Planned Stack
+Run each script from its own chapter directory, because its imports and paths are chapter-local:
 
-Python, PyTorch, NumPy, Matplotlib, and scikit-learn.
+```bash
+cd chapter_04_rnn
+python -c "from pathlib import Path; Path('Saved_Model').mkdir(exist_ok=True)"
+python main.py
+```
+
+The RNN example requires the UCI HAR Dataset under `chapter_04_rnn/Data/UCI HAR Dataset/`. The CNN, GAN, and distillation chapters have additional checkpoint or dataset requirements; review their READMEs before running.
+
+Some scripts open Matplotlib windows and retain a standard-library `turtle` import, so a desktop Python installation with Tk support may be required. Older whole-model checkpoint loads may need review when changing PyTorch versions.
+
+## Source Organization
+
+| Original local folder | Repository chapter |
+| --- | --- |
+| `Fasl_CNN` | `chapter_03_cnn` |
+| `Fasl_rnn_lstm_gru` | `chapter_04_rnn` |
+| `Fasl_Transformer` | `chapter_05_transformer` |
+| `Fasl_GAN` | `chapter_06_gan` |
+| `Fasl_Learning` | `chapter_07_knowledge_distillation` |
+| `Fasl_CV` | `chapter_08_computer_vision` |
+
+Files use descriptive names such as `models.py`, `dataset.py`, `training.py`, and `exercise.py`. Local imports were updated to match. See [docs/source-map.json](docs/source-map.json) for the original names and transformation records.
+
+Dataset copies, saved weights, Python caches, and the separate local `Deep-Learning-Course2` scaffold were not included in this import. Existing unimplemented chapters remain marked as planned.
 
 ## License
 
-This repository is licensed under the [MIT License](LICENSE).
+See the existing [MIT License](LICENSE).

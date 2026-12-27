@@ -1,0 +1,10 @@
+# Dependencies inferred from the imported source; versions are not yet locked.
+torch
+torchvision
+numpy
+matplotlib
+pandas
+scikit-learn
+scipy
+tqdm
+Pillow
